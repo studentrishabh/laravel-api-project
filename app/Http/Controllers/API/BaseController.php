@@ -31,4 +31,8 @@ return response()->json($response,200);
 
     return response()->json($response, $code);
     }
+
+    public function checkout($request, $data){
+        
+    }
 }
